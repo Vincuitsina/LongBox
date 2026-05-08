@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>About Us</title>
+    <link rel="stylesheet" href="stylesheet.css" />
+</head>
+
+<body>
+    <nav class="nav1">
+        <ul class="top">
+            <li><a href="HomePage.html">Home</a></li>
+            <li><a href="AboutUs.html">About Us</a></li>
+            <li><a href="MyCollection.html">My Collection</a></li>
+            <li id="authNavItem">
+                <a href="Login.html" id="authButton">Login</a>
+            </li>
+        </ul>
+    </nav>
+    <div class="box">
+        <h1>About Us</h1>
+        <h2 align="center">Who are we?</h2>
+        <ul>
+            <li>Ryan Stairs: UI and styling. <br></li>
+            <li>Jason Floyd: Programing and backend work.</li>
+        </ul>
+        <h2 align="center">How Does it Work?</h2>
+        <ul>
+            <li>All Frontend to Backend Logic is handled by JavaScript and Node.js.<br></li>
+            <li>Navigation buttons are simple html links.<br></li>
+            <ul><li>Login/Logout are handled by javascript to make it variable and store the current user.<br></li></ul>
+            <li>All validation and fetches are run from validate.js.<br></li>
+            <li>All Backend logic is handled by Node.js and Express in server.js.<br></li>
+            <ul>
+                <li>Storing Information in users.json and collections.json<br></li>
+                <li>Stores logged in user to local memory for session management.<br></li>
+            </ul>
+        
+        </ul>
+    </div>
+    <script src="validate.js"></script>
+</body>
+</html>

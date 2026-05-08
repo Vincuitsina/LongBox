@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Home Page</title>
+    <link rel="stylesheet" href="stylesheet.css" />
+</head>
+
+<body>
+    <nav class="nav1">
+        <ul class="top">
+            <li><a href="HomePage.html">Home</a></li>
+            <li><a href="AboutUs.html">About Us</a></li>
+            <li><a href="MyCollection.html">My Collection</a></li>
+            <li><a href="Login.html">Login</a></li>
+        </ul>
+    </nav>
+    <div class="box">
+        <h1>Log into Longbox</h1>
+        <box>
+            <form style="text-align: center;" id="registrationForm" onsubmit="return validateForm()">
+
+                <!-- Name -->
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="text" id="email" name="email">
+                </div>
+                <div class="form-group">
+                    <label for="phoneNumber">Phone Number:</label>
+                    <input type="text" id="phoneNumber" name="phoneNumber">
+                </div>
+                </br>
+                <div class="form-group">
+                    <button class="login-button" type="submit">Login</button>
+                    <button class="login-button" type="reset" style="margin-left: 10px;">Cancel</button>
+                </div>
+                <div class="form-group">
+                    <p>New User? <a href="registration.html">Register here</a></p>
+                </div>
+            </form>
+        </box>
+    </div>
+    <script src="validate.js"></script>
+</body>
+</html>

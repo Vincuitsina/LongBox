@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>My Collection</title>
+  <link rel="stylesheet" href="stylesheet.css" />
+</head>
+
+<body>
+  <nav class="nav1">
+    <ul class="top">
+      <li><a href="HomePage.html">Home</a></li>
+      <li><a href="AboutUs.html">About Us</a></li>
+      <li><a href="MyCollection.html">My Collection</a></li>
+      <li id="authNavItem">
+        <a href="Login.html" id="authButton">Login</a>
+      </li>
+    </ul>
+  </nav>
+
+  <div class="box">
+    <h1>My Collection</h1>
+
+    <form id="cardForm" style="text-align: center;">
+      <label for="cardInput">Add Card:</label>
+      <input
+        type="text"
+        id="cardInput"
+        placeholder='EX: "Sol Ring" CMM 2'
+      />
+      <button class="login-button" type="submit">Add Card</button>
+      <p id="cardError" class="form-error"></p>
+    </form>
+
+    <div class="table-container">
+      <table id="collectionTable">
+        <thead>
+          <tr>
+            <th>Card Name</th>
+            <th>Set</th>
+            <th>Amount</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+  <script src="validate.js"></script>
+</body>
+</html>

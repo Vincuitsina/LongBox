@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Jason Floyd",
+    "dob": "2001-09-19",
+    "email": "floydboys91213@gmail.com",
+    "phoneNumber": "9514899075",
+    "gender": "male"
+  },
+  {
+    "name": "Ryan Stairs",
+    "dob": "2001-01-27",
+    "email": "rstairs27@gmail.com",
+    "phoneNumber": "9097680299",
+    "gender": "other"
+  }
+]
